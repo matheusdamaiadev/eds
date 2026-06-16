@@ -4,8 +4,8 @@
 :root {
     --color-primary: #121212;       /* Fundo quase preto para dar destaque */
     --color-primary-hover: #1f1f1f;
-    --color-accent: #ff6600;        /* Laranja clássico Burger / Fogo */
-    --color-accent-hover: #e05900;
+    --color-accent: #faa61b;        /* Laranja clássico Burger / Fogo */
+    --color-accent-hover: #f79a04;
     --color-bg-light: #f9f9f9; 
     --color-text-dark: #2c2c2c;
     --color-text-light: #ffffff;
@@ -158,6 +158,9 @@ body {
     padding: 14px 8%;
     background-color: var(--color-primary);
     box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    .logo {
+        color: var(--color-accent);
+    }
 }
 
 .nav-list {
