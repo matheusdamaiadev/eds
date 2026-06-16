@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio - Ed's Burguer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="cardapio.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- HEADER IDÊNTICO À HOME -->
+    <header class="site-header">
+        <a class="logo" href="index.html" aria-label="Ed's Burguer Home">
+            Ed's Burguer
+        </a>
+
+        <button class="menu-toggle" id="mobile-menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="site-navigation">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+
+        <nav class="site-nav" id="site-navigation" aria-label="Navegação principal">
+            <ul class="nav-list">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="#combos">Combos</a></li>
+                <li><a href="#burguers">Burguers</a></li>
+                <li><a href="#bebidas">Bebidas</a></li>
+                <li><a href="#chocolates">Chocolates</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main style="padding-top: 100px;">
+        <div class="container">
+            
+            <!-- SEÇÃO DE COMBOS -->
+            <section id="combos" class="menu-section">
+                <div class="section-heading">
+                    <span>Os Mais Pedidos</span>
+                    <h2>Nossos Combos no iFood</h2>
+                    <p class="section-subtitle">Clique em qualquer card para abrir direto no app.</p>
+                </div>
+
+                <div class="ifood-grid">
+                    
+                    <!-- Card 1 -->
+                    <a href="https://www.ifood.com.br/delivery/joinville-sc/eds-burger-nova-brasilia/369d6de5-f2cd-4d30-9bb1-b1839f88ea03?UTM_Medium=share" class="ifood-card" target="_blank" rel="noopener noreferrer">
+                        <div class="ifood-info">
+                            <h3>Combo Bacon Barbecue Burger</h3>
+                            <p class="ifood-desc">Pão tradicional, hambúrguer (180g), queijo mussarela, bacon em fatias, cebola caramelizadas, alface americana, maionese e molho barbecue.</p>
+                            <span class="ifood-serves">👤 Serve 1 pessoa</span>
+                            <span class="ifood-price">R$ 56,00</span>
+                        </div>
+                        <div class="ifood-img-box">
+                            <img src="img/combo-bacon.jpg" alt="Combo Bacon Barbecue Burger">
+                        </div>
+                    </a>
+
+                    <!-- Card 2 -->
+                    <a href="https://www.ifood.com.br/delivery/joinville-sc/eds-burger-nova-brasilia/369d6de5-f2cd-4d30-9bb1-b1839f88ea03?UTM_Medium=share" class="ifood-card" target="_blank" rel="noopener noreferrer">
+                        <div class="ifood-info">
+                            <h3>Combo box</h3>
+                            <p class="ifood-desc">Na caixa, dois burgers classic (100g) + batata-frita (300g) + porção de Anéis de Cebola (6 unid.) + 1 maionese + 1 Guaraná...</p>
+                            <span class="ifood-serves">👥 Serve 2 pessoas</span>
+                            <span class="ifood-price">R$ 87,00</span>
+                        </div>
+                        <div class="ifood-img-box">
+                            <img src="img/combo-box.jpg" alt="Combo box">
+                        </div>
+                    </a>
+
+                    <!-- Card 3 -->
+                    <a href="https://www.ifood.com.br/delivery/joinville-sc/eds-burger-nova-brasilia/369d6de5-f2cd-4d30-9bb1-b1839f88ea03?UTM_Medium=share" class="ifood-card" target="_blank" rel="noopener noreferrer">
+                        <div class="ifood-info">
+                            <h3>Combo Chicken</h3>
+                            <p class="ifood-desc">1 Chicken crispy burguer + 1 fritas 140g + 1 coca lata 350ml. Ingredientes: Pão de Fubá, Hambúrguer empanado de frango...</p>
+                            <span class="ifood-serves">👤 Serve 1 pessoa</span>
+                            <span class="ifood-price">R$ 53,00</span>
+                        </div>
+                        <div class="ifood-img-box">
+                            <img src="img/combo-chicken.jpg" alt="Combo Chicken">
+                        </div>
+                    </a>
+
+                    <!-- Card 4 -->
+                    <a href="https://www.ifood.com.br/delivery/joinville-sc/eds-burger-nova-brasilia/369d6de5-f2cd-4d30-9bb1-b1839f88ea03?UTM_Medium=share" class="ifood-card" target="_blank" rel="noopener noreferrer">
+                        <div class="ifood-info">
+                            <h3>Combo Classic</h3>
+                            <p class="ifood-desc">1 Burger Classic 180g + 1 Fritas 140g + 1 Refri lata + 1 maionese. Ingredientes: Pão tradicional, hambuguer (180g), queijo...</p>
+                            <span class="ifood-serves">👤 Serve 1 pessoa</span>
+                            <span class="ifood-price">R$ 52,00</span>
+                        </div>
+                        <div class="ifood-img-box">
+                            <img src="img/combo-classic.jpg" alt="Combo Classic">
+                        </div>
+                    </a>
+
+                    <!-- Card 5 -->
+                    <a href="https://www.ifood.com.br/delivery/joinville-sc/eds-burger-nova-brasilia/369d6de5-f2cd-4d30-9bb1-b1839f88ea03?UTM_Medium=share" class="ifood-card" target="_blank" rel="noopener noreferrer">
+                        <div class="ifood-info">
+                            <h3>Combo costela</h3>
+                            <p class="ifood-desc">1 costela burguer + 1 refrigerante lata + 1 batata-frita (140g) + 1 maionese. Ingredientes: Pão tradicional, hambúrguer de costela...</p>
+                            <span class="ifood-serves">👤 Serve 1 pessoa</span>
+                            <span class="ifood-price">R$ 55,00</span>
+                        </div>
+                        <div class="ifood-img-box">
+                            <img src="img/combo-costela.jpg" alt="Combo costela">
+                        </div>
+                    </a>
+
+                    <!-- Card 6 -->
+                    <a href="https://www.ifood.com.br/delivery/joinville-sc/eds-burger-nova-brasilia/369d6de5-f2cd-4d30-9bb1-b1839f88ea03?UTM_Medium=share" class="ifood-card" target="_blank" rel="noopener noreferrer">
+                        <div class="ifood-info">
+                            <h3>Combo Divino</h3>
+                            <p class="ifood-desc">1 Divino Burguer + 1 fritas 140g + 1 coca lata 350ml Ingredientes: Pão tradicional, hambuguer de costela (200g), queijo mussarel...</p>
+                            <span class="ifood-serves">👤 Serve 1 pessoa</span>
+                            <span class="ifood-price">R$ 55,00</span>
+                        </div>
+                        <div class="ifood-img-box">
+                            <img src="img/combo-divino.jpg" alt="Combo Divino">
+                        </div>
+                    </a>
+
+                    <!-- Card 7 -->
+                    <a href="https://www.ifood.com.br/delivery/joinville-sc/eds-burger-nova-brasilia/369d6de5-f2cd-4d30-9bb1-b1839f88ea03?UTM_Medium=share" class="ifood-card" target="_blank" rel="noopener noreferrer">
+                        <div class="ifood-info">
+                            <h3>Combo Duplo</h3>
+                            <p class="ifood-desc">1 Burger Duplo + 1 Fritas 140g + 1 Refri Lata + 1 maionese. Ingredientes: Pão tradicional, hambuguer duplo 100 g cada,...</p>
+                            <span class="ifood-serves">👤 Serve 1 pessoa</span>
+                            <span class="ifood-price">R$ 56,00</span>
+                        </div>
+                        <div class="ifood-img-box">
+                            <img src="img/combo-duplo.jpg" alt="Combo Duplo">
+                        </div>
+                    </a>
+
+                    <!-- Card 8 -->
+                    <a href="https://www.ifood.com.br/delivery/joinville-sc/eds-burger-nova-brasilia/369d6de5-f2cd-4d30-9bb1-b1839f88ea03?UTM_Medium=share" class="ifood-card" target="_blank" rel="noopener noreferrer">
+                        <div class="ifood-info">
+                            <h3>Combo American</h3>
+                            <p class="ifood-desc">1 Ameican burger + 1 Fritas 140g + 1 Refri lata + 1 maionese. Ingredientes: Pão tradicional, hambuguer (140g), queijo...</p>
+                            <span class="ifood-serves">👤 Serve 1 pessoa</span>
+                            <span class="ifood-price">R$ 49,00</span>
+                        </div>
+                        <div class="ifood-img-box">
+                            <img src="img/combo-american.jpg" alt="Combo American">
+                        </div>
+                    </a>
+
+                    <!-- Card 9 -->
+                    <a href="https://www.ifood.com.br/delivery/joinville-sc/eds-burger-nova-brasilia/369d6de5-f2cd-4d30-9bb1-b1839f88ea03?UTM_Medium=share" class="ifood-card" target="_blank" rel="noopener noreferrer">
+                        <div class="ifood-info">
+                            <h3>Combo Egg burger</h3>
+                            <p class="ifood-desc">1 Egg burger + 1 refrigerante lata + 1 batata-frita (140g) + 1 maionese. Ingredientes: Pão de fubá, ovo, carne de (120g), queij...</p>
+                            <span class="ifood-serves">👤 Serve 1 pessoa</span>
+                            <span class="ifood-price">R$ 49,50</span>
+                        </div>
+                        <div class="ifood-img-box">
+                            <img src="img/combo-egg.jpg" alt="Combo Egg burger">
+                        </div>
+                    </a>
+
+                    <!-- Card 10 -->
+                    <a href="https://www.ifood.com.br/delivery/joinville-sc/eds-burger-nova-brasilia/369d6de5-f2cd-4d30-9bb1-b1839f88ea03?UTM_Medium=share" class="ifood-card" target="_blank" rel="noopener noreferrer">
+                        <div class="ifood-info">
+                            <h3>Combo Familia</h3>
+                            <p class="ifood-desc">4 Burgers Classic + Batata - frita (500g) Obs.: acompanha uma maionese. Ingredientes do burger: Pão tradicional, hambúrguer...</p>
+                            <span class="ifood-serves">👥 Serve 4 pessoas</span>
+                            <span class="ifood-price">R$ 125,00</span>
+                        </div>
+                        <div class="ifood-img-box">
+                            <img src="img/combo-familia.jpg" alt="Combo Familia">
+                        </div>
+                    </a>
+
+                </div>
+            </section>
+
+            <!-- OUTRAS SEÇÕES (BURGUERS, BEBIDAS, CHOCOLATES) -->
+            <section id="burguers" class="menu-section">
+                <div class="section-heading"><h2>Burguers</h2></div>
+                <div class="ifood-grid"><p class="empty-msg">Em breve, novos hambúrgueres individuais aqui!</p></div>
+            </section>
+
+            <section id="bebidas" class="menu-section">
+                <div class="section-heading"><h2>Bebidas</h2></div>
+                <div class="ifood-grid"><p class="empty-msg">Em breve, opções de bebidas geladas aqui!</p></div>
+            </section>
+
+            <section id="chocolates" class="menu-section">
+                <div class="section-heading"><h2>Chocolates</h2></div>
+                <div class="ifood-grid"><p class="empty-msg">Em breve, sobremesas e chocolates aqui!</p></div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-logo">Ed's Burguer</div>
+            <p>Hambúrguer Artesanal. O sabor que une a galera.</p>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ed's Burguer. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

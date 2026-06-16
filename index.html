@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ed's Burguer - Hambúrguer Artesanal em Joinville</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <a class="logo" href="#inicio" aria-label="Ed's Burguer Home">
+            Ed's Burguer
+        </a>
+
+        <button class="menu-toggle" id="mobile-menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="site-navigation">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+
+        <nav class="site-nav" id="site-navigation" aria-label="Navegação principal">
+            <ul class="nav-list">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="cardapio.html">Cardápio</a></li>
+                <li><a href="#instagram">Instagram</a></li>
+                <li><a href="#contato">Localização</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-content">
+                <span>Hambúrguer Artesanal de Verdade</span>
+                <h1>Ed's Burguer</h1>
+                <p>O sabor que você procura, preparado com ingredientes selecionados e aquele ponto perfeito. Peça direto pelo iFood ou tire suas dúvidas no WhatsApp!</p>
+                <div class="hero-btns">
+                    <a href="https://www.ifood.com.br/delivery/joinville-sc/eds-burger-nova-brasilia/369d6de5-f2cd-4d30-9bb1-b1839f88ea03?UTM_Medium=share" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Fazer Pedido no iFood</a>
+                    <a href="cardapio.html" class="btn btn-outline">Ver o Cardápio</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="menu-section" id="combos">
+            <div class="container">
+                <div class="section-heading">
+                    <span>Os Mais Pedidos</span>
+                    <h2>Nossos Combos no iFood</h2>
+                    <p class="section-subtitle">Clique em qualquer card para abrir diretamente no app e garantir seu burger!</p>
+                </div>
+                
+                <div class="ifood-grid">
+                    <a href="https://www.ifood.com.br/delivery/joinville-sc/eds-burger-nova-brasilia/369d6de5-f2cd-4d30-9bb1-b1839f88ea03?UTM_Medium=share" class="ifood-card" target="_blank" rel="noopener noreferrer">
+                        <div class="ifood-info">
+                            <h3>Combo Bacon Barbecue Burger</h3>
+                            <p class="ifood-desc">Pão tradicional, hambúrguer (180g), queijo mussarela, bacon em fatias, cebola caramelizada, alface americana, maionese e molho barbecue.</p>
+                            <span class="ifood-serves">👤 Serve 1 pessoa</span>
+                            <span class="ifood-price">R$ 56,00</span>
+                        </div>
+                        <div class="ifood-img-box">
+                            <img src="img/combo-bacon.jpg" alt="Combo Bacon Barbecue Burger">
+                        </div>
+                    </a>
+
+                    <a href="https://www.ifood.com.br/delivery/joinville-sc/eds-burger-nova-brasilia/369d6de5-f2cd-4d30-9bb1-b1839f88ea03?UTM_Medium=share" class="ifood-card" target="_blank" rel="noopener noreferrer">
+                        <div class="ifood-info">
+                            <h3>Combo Box</h3>
+                            <p class="ifood-desc">Na caixa, dois burgers classic (100g) + batata-frita (300g) + porção de Anéis de Cebola (6 unid.) + 1 maionese + 1 Guaraná...</p>
+                            <span class="ifood-serves">👥 Serve 2 pessoas</span>
+                            <span class="ifood-price">R$ 87,00</span>
+                        </div>
+                        <div class="ifood-img-box">
+                            <img src="img/combo-box.jpg" alt="Combo Box">
+                        </div>
+                    </a>
+
+                    <a href="https://www.ifood.com.br/delivery/joinville-sc/eds-burger-nova-brasilia/369d6de5-f2cd-4d30-9bb1-b1839f88ea03?UTM_Medium=share" class="ifood-card" target="_blank" rel="noopener noreferrer">
+                        <div class="ifood-info">
+                            <h3>Combo Chicken</h3>
+                            <p class="ifood-desc">1 Chicken crispy burguer + 1 fritas 140g + 1 coca lata 350ml. Ingredientes: Pão de Fubá, Hambúrguer empanado de frango...</p>
+                            <span class="ifood-serves">👤 Serve 1 pessoa</span>
+                            <span class="ifood-price">R$ 53,00</span>
+                        </div>
+                        <div class="ifood-img-box">
+                            <img src="img/combo-chicken.jpg" alt="Combo Chicken">
+                        </div>
+                    </a>
+
+                    <a href="https://www.ifood.com.br/delivery/joinville-sc/eds-burger-nova-brasilia/369d6de5-f2cd-4d30-9bb1-b1839f88ea03?UTM_Medium=share" class="ifood-card" target="_blank" rel="noopener noreferrer">
+                        <div class="ifood-info">
+                            <h3>Combo Classic</h3>
+                            <p class="ifood-desc">1 Burger Classic 180g + 1 Fritas 140g + 1 Refri lata + 1 maionese. Ingredientes: Pão tradicional, hambúrguer (180g), queijo...</p>
+                            <span class="ifood-serves">👤 Serve 1 pessoa</span>
+                            <span class="ifood-price">R$ 52,00</span>
+                        </div>
+                        <div class="ifood-img-box">
+                            <img src="img/combo-classic.jpg" alt="Combo Classic">
+                        </div>
+                    </a>
+                </div>
+
+                <div class="menu-cta">
+                    <p>Quer ver o cardápio completo com todos os nossos burgers e acompanhamentos?</p>
+                    <a href="https://www.ifood.com.br/delivery/joinville-sc/eds-burger-nova-brasilia/369d6de5-f2cd-4d30-9bb1-b1839f88ea03?UTM_Medium=share" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Abrir Cardápio Completo no iFood</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="instagram-cta-section" id="instagram">
+            <div class="container">
+                <div class="instagram-cta-content">
+                    <div class="instagram-icon-box">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="instagram-svg">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </div>
+                    <h2>Acompanhe Nossas Novidades</h2>
+                    <p>Siga a gente no Instagram para ficar por dentro dos nossos bastidores, sorteios e promoções semanais deliciosas!</p>
+                    <a href="https://www.instagram.com/burger.eds/" target="_blank" class="instagram-handle">@burger.eds</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contato">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2>Venha nos Visitar</h2>
+                        <p>Além do nosso delivery super rápido pelo iFood, você também pode vir retirar o seu pedido ou saborear direto na nossa casa!</p>
+                        
+                        <div class="info-item">
+                            <strong>📍 Endereço</strong>
+                            <p>Rua Nova Brasília, - Joinville, SC</p> </div>
+
+                        <div class="info-item">
+                            <strong>⏰ Horário de Atendimento</strong>
+                            <p>Quarta a Domingo: 19h às 23h</p>
+                        </div>
+
+                        <div class="info-item">
+                            <strong>📲 WhatsApp</strong>
+                            <p>(47) 99774-9116</p>
+                        </div>
+                    </div>
+
+                    <div class="map-box">
+                        <div class="location-card">
+                            <h3>Ed's Burguer</h3>
+                            <p>Bairro Nova Brasília, Joinville. Fácil acesso e o melhor aroma da região!</p>
+                            <a href="https://maps.google.com/?q=Eds+Burger+Nova+Brasilia+Joinville" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Como Chegar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <a href="https://wa.me/5547997749116?text=Olá! Vim pelo site e gostaria de tirar uma dúvida." class="whatsapp-floating" target="_blank" rel="noopener noreferrer" aria-label="Contato direto pelo WhatsApp">
+        💬
+    </a>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-logo">Ed's Burguer</div>
+            <p>Hambúrguer Artesanal. O sabor que une a galera.</p>
+            <div class="footer-bottom">
+                <p>© 2026 Ed's Burguer. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
